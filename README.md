@@ -1,22 +1,27 @@
 # Hangman-Python
 
-## 🎮 Description  
-Un jeu du pendu (hangman) codé en Python durant l’année de lycée.  
-Objectif : mettre en pratique les bases de Python (variables, boucles, fonctions, conditions) dans un projet simple et fun.
+Jeu du pendu en console, écrit en Python au lycée pour pratiquer les bases du langage : fonctions, boucles, ensembles, lecture de fichier.
 
----
+## Fonctionnement
 
-## 🧠 Fonctionnalités  
-- Sélection aléatoire d’un mot à deviner.  
-- Affichage des lettres non devinées sous forme de « _ ».  
-- Saisie de lettres par l’utilisateur avec gestion des erreurs (entrée non valide, lettres déjà proposées).  
-- Compteur d’essais restants.  
-- Victoire ou défaite affichée clairement.
+- Un mot est tiré au hasard dans `liste_mots`.
+- Le mot s'affiche avec des `_` à la place des lettres à trouver, avec la liste des lettres déjà proposées.
+- Chaque erreur fait avancer le dessin ASCII du pendu, jusqu'à 6 erreurs.
+- Une saisie invalide (plusieurs caractères, chiffre…) est redemandée.
+- En fin de partie, le jeu propose de rejouer.
 
----
+## Lancer le jeu
 
-## 🛠 Installation & utilisation  
-1. Clone le dépôt :  
-   ```bash
-   git clone https://github.com/JustTheJules/Hangman-Python.git
-   cd Hangman-Python
+Python 3, aucune dépendance.
+
+```bash
+git clone https://github.com/NardenLaSouris/Hangman-Python.git
+cd Hangman-Python
+python3 Hangman_py.py
+```
+
+Le programme doit être lancé depuis le dossier du projet, car il lit `liste_mots` à côté du script.
+
+## Personnaliser les mots
+
+`liste_mots` contient un mot par ligne. Il suffit d'en ajouter ou d'en retirer.
